@@ -1,0 +1,96 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to forecast" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f2e3]:
+    - link "☀ HeatCast" [ref=f2e4] [cursor=pointer]:
+      - /url: ./
+    - generic [ref=f2e5]:
+      - text: Heatwave outlook
+      - generic [ref=f2e6]: Research prototype
+  - main [ref=f2e7]:
+    - generic [ref=f2e8]:
+      - paragraph [ref=f2e9]: LOCAL WEATHER. A CLEARER PICTURE.
+      - heading "Understand the heat ahead of you." [level=1] [ref=f2e10]: Understand the heatahead of you.
+      - paragraph [ref=f2e11]: Check the heatwave signal for your location, explore the temperatures behind it, and understand what the forecast means.
+    - region "01 Choose your outlook" [ref=f2e12]:
+      - generic [ref=f2e13]:
+        - heading "01 Choose your outlook" [level=2] [ref=f2e14]:
+          - generic [ref=f2e15]: "01"
+          - text: Choose your outlook
+        - generic "Forecast source" [ref=f2e16]:
+          - button "Live outlook" [ref=f2e17] [cursor=pointer]
+          - button "Past example" [pressed] [ref=f2e18] [cursor=pointer]
+      - paragraph [ref=f2e19]: Seven supported European locations. Past examples let you compare predictions with observed outcomes.
+      - generic [ref=f2e20]:
+        - generic [ref=f2e21]:
+          - text: Location
+          - combobox "Location" [ref=f2e22]:
+            - option "Paris, France" [selected]
+            - option "London, United Kingdom"
+            - option "Madrid, Spain"
+            - option "Rome, Italy"
+            - option "Athens, Greece"
+            - option "Berlin, Germany"
+            - option "Warsaw, Poland"
+        - generic [ref=f2e23]:
+          - text: Target date UTC
+          - textbox "Target date UTC Live dates follow the selected lead time." [ref=f2e24]: 2026-08-12
+          - text: Live dates follow the selected lead time.
+        - group "How far ahead?" [ref=f2e25]:
+          - generic [ref=f2e27]:
+            - button "1 day" [pressed] [ref=f2e28] [cursor=pointer]
+            - button "3 days" [ref=f2e29] [cursor=pointer]
+            - button "7 days" [ref=f2e30] [cursor=pointer]
+    - generic [ref=f2e31]:
+      - heading "02 Read the forecast" [level=2] [ref=f2e32]:
+        - generic [ref=f2e33]: "02"
+        - text: Read the forecast
+      - article [ref=f2e34]:
+        - generic [ref=f2e35]:
+          - paragraph [ref=f2e36]: PAST EXAMPLE · JUL–SEP 2026
+          - heading "Paris, France" [level=3] [ref=f2e37]
+          - paragraph [ref=f2e38]: 12 Aug 2026 · 1 day ahead
+          - heading "Heatwave signal detected" [level=4] [ref=f2e39]
+          - paragraph [ref=f2e40]: Estimated probability of a third or later consecutive hot day. This crosses the model’s 23% signal threshold.
+          - paragraph [ref=f2e41]: "Observed afterward: heatwave day confirmed in ERA5. The prediction matched."
+        - generic [ref=f2e42]:
+          - strong [ref=f2e43]: 94%
+          - generic [ref=f2e44]: Heatwave probability
+      - generic [ref=f2e45]:
+        - strong [ref=f2e46]: What this means for your plans
+        - paragraph [ref=f2e47]: Review the hot-day pattern below and check official local heat advisories before making plans.
+      - article [ref=f2e48]:
+        - heading "03 See the temperatures behind it" [level=2] [ref=f2e49]
+        - generic [ref=f2e50]:
+          - generic [ref=f2e51]:
+            - heading "Forecast compared with what happened" [level=3] [ref=f2e52]
+            - paragraph [ref=f2e53]: The forecast was saved before the selected day. Observed temperatures show what happened afterward.
+          - button "Refresh outlook" [ref=f2e54] [cursor=pointer]
+        - generic [ref=f2e55]:
+          - button "Observed" [pressed] [ref=f2e56] [cursor=pointer]
+          - button "Forecast" [pressed] [ref=f2e58] [cursor=pointer]
+          - button "Hot-day threshold" [pressed] [ref=f2e60] [cursor=pointer]
+          - combobox "Chart window" [ref=f2e62]:
+            - option "14 days"
+            - option "21 days" [selected]
+        - img "Temperature in Paris, target 12 Aug 2026. Forecast and local threshold; historical observations only where available. Use arrow keys to inspect dates." [ref=f2e64]:
+          - generic [ref=f2e66]: TARGET EVENT DAY
+          - generic [ref=f2e67]: 20°
+          - generic [ref=f2e68]: 25°
+          - generic [ref=f2e69]: 30°
+          - generic [ref=f2e70]: 35°
+          - generic [ref=f2e71]: 40°
+          - generic [ref=f2e72]: 45°
+          - generic [ref=f2e73]: 2 Aug
+          - generic [ref=f2e74]: 9 Aug
+          - generic [ref=f2e75]: 16 Aug
+          - generic [ref=f2e76]: 22 Aug
+          - generic [ref=f2e80]: Warning issued
+        - generic [ref=f2e83]:
+          - paragraph [ref=f2e84]: "Observed: retrospective ERA5 verification · Forecast: one frozen GFS run · Shading: days required by the event rule"
+          - generic [ref=f2e85]: "Target: 12 Aug"
+      - group [ref=f2e86]:
+        - generic "How to interpret this outlook" [ref=f2e87] [cursor=pointer]
+    - generic [ref=f2e88]:
+      - generic [ref=f2e89]: HeatCast · Heatwave research prototype
+      - generic [ref=f2e90]: "Weather: NOAA GFS / Open-Meteo · Climate reference: ERA5"
